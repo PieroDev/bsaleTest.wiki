@@ -20,7 +20,7 @@ A continuación se muestra el arbol de directorios de la aplicación (solo back-
 
 Se encarga de arrancar el servidor, con express esto resulta algo de rutina, declaramos las variables que necesitamos para hacer la conexión, declaramos el puerto, en este caso en el puerto 8000. Además, si ```sh process.env.PORT ``` no esta definido, en esta oportunidad, heroku le asignará un puerto.
 
-Con static la carpeta '/public' quedará accesible para que el servidor la pueda servir.
+Con static, la carpeta '/public' quedará accesible para que el servidor la pueda servir.
 
 Finalmente con el listener sabremos el estado del servidor.
 
@@ -42,9 +42,28 @@ app.use(express.json())
 app.listen(port, () => console.log("app running at port: "+port))
 ```
 
+### dataBase.js
 
+Se encarga de generar la conexión con la base de datos SQL mediante las credenciales entregadas para el ejercicio.
+En caso de que la conexión falle, devolverá un error, de lo contrario, indicará que la conexión fue exitosa
 
+```sh
+const mysql = require('mysql')
 
+const sqlConn = mysql.createConnection({
+    host: "mdb-test.c6vunyturrl6.us-west-1.rds.amazonaws.com",
+    user: "bsale_test",
+    password: "bsale_test",
+    database: "bsale_test",
+})
+//Check connection
+sqlConn.connect(error =>{
+    if(error) throw error;
+    console.log('Server (database) is running')
+})
+
+module.exports = sqlConn
+```
 
 
 
