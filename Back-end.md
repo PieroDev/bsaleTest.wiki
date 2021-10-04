@@ -18,7 +18,7 @@ A continuación se muestra el arbol de directorios de la aplicación (solo back-
 
 ### app.js
 
-Se encarga de arrancar el servidor, con express esto resulta algo de rutina, declaramos las variables que necesitamos para hacer la conexión, declaramos el puerto, en este caso en el puerto 8000. Además, si ```sh process.env.PORT ``` no esta definido, en esta oportunidad, heroku le asignará un puerto.
+Se encarga de arrancar el servidor, con express esto resulta algo de rutina, declaramos las variables que necesitamos para hacer la conexión, declaramos el puerto, en este caso en el puerto 8000. Además, si ``` process.env.PORT ``` no esta definido, en esta oportunidad, heroku le asignará un puerto.
 
 Con static, la carpeta '/public' quedará accesible para que el servidor la pueda servir.
 
@@ -91,14 +91,8 @@ router.get('/category/all', (req, res) => {
     })
 })
 ```
+Todas las demás rutas se comportan de una manera similar, cambiando que peticiones hagan a la base de datos.
 
 
-
-
-
-
-```sh
-
-```
 
 
