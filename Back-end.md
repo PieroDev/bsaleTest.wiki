@@ -7,7 +7,7 @@ A continuación se muestra el arbol de directorios de la aplicación (solo back-
 ```sh
    src
     │   app.js                        // Se encarga de arrancar el servidor
-    │   dataBase.js                   // Se encarga de crear la conección a la base de datos
+    │   dataBase.js                   // Se encarga de crear la conexión a la base de datos
     │   
     │           
     └───routes
@@ -18,8 +18,14 @@ A continuación se muestra el arbol de directorios de la aplicación (solo back-
 
 ### app.js
 
+Se encarga de arrancar el servidor, con express esto resulta algo de rutina, declaramos las variables que necesitamos para hacer la conexión, declaramos el puerto, en este caso en el puerto 8000. Además, si ```sh process.env.PORT ``` no esta definido, en esta oportunidad, heroku le asignará un puerto.
+
+Con static la carpeta '/public' quedará accesible para que el servidor la pueda servir.
+
+Finalmente con el listener sabremos el estado del servidor.
+
 ```sh
-  const express = require('express')
+const express = require('express')
 const path = require('path')
 const app = express()
 const port = process.env.PORT || 8000
