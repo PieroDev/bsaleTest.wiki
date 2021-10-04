@@ -65,8 +65,32 @@ sqlConn.connect(error =>{
 module.exports = sqlConn
 ```
 
+### bsaleApi.js
 
+Este archivo se encarga de manejar las rutas para que la api pueda hacer las peticiones al servidor.
 
+Gracias a express y Router() podemos generar las rutas para administrar las rutas.
+
+En este archivo hay distintas rutas, las cuales hacen distintas peticiones a la base de datos y retorna la información en caso de que sea exitoso.
+
+#### Ejemplo de ruta:
+
+En este caso, se maneja la ruta ```sh /category/all ``` y se genera una petición a la DB. La cual en este caso retornará todas las categorias existentes en ella.
+
+```sh
+router.get('/category/all', (req, res) => {
+    sqlConn.query("SELECT * FROM category", 
+    (err, rows) =>{ 
+        if(err){
+            console.log(err)
+            res.json({status: false})
+        }
+        else{
+            res.json(rows)
+        }
+    })
+})
+```
 
 
 
