@@ -75,7 +75,7 @@ En este archivo hay distintas rutas, las cuales hacen distintas peticiones a la 
 
 #### Ejemplo de ruta:
 
-En este caso, se maneja la ruta ```sh /category/all ``` y se genera una petición a la DB. La cual en este caso retornará todas las categorias existentes en ella.
+En este caso, se maneja la ruta ``` /category/all ``` y se genera una petición a la DB. La cual en este caso retornará todas las categorias existentes en ella.
 
 ```sh
 router.get('/category/all', (req, res) => {
