@@ -1,1 +1,49 @@
 # En esta página esta la informacion respecto al front end
+
+<div id="top"></div>
+
+A continuación se muestra el arbol de directorios de la aplicación (solo front-end)
+```sh
+   src
+    │   
+    │──public
+       │   cartList.html            // Página estática que muestra la lista de tu carro de compras
+       │   index.html               // Página estática principal del proyecto
+       │
+       ├───img                      // Carpeta con distintas imagenes que utiliza el sitio
+       │       
+       ├───scripts
+       │       cartList.js          // Scripts con distintas funcionalidades para la pagina de carro de compras
+       │       index.js             // Scripts con distintas funcionalidades para la pagina principal del sitio
+       │       
+       └───styles
+               index.css             // Estilos para el sitio
+               spinner.css           // Estilos para spinner (Elemento que indica la carga del sitio)
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p align="right">(<a href="#top">Volver al inicio</a>)</p>
