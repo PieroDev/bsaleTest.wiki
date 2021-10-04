@@ -1,8 +1,9 @@
-# En esta página esta la informacion respecto al front end
-
 <div id="top"></div>
 
+# Informacion respecto al front-end
+
 A continuación se muestra el arbol de directorios de la aplicación (solo front-end)
+
 ```sh
    src
     │   
@@ -20,6 +21,12 @@ A continuación se muestra el arbol de directorios de la aplicación (solo front
                index.css             // Estilos para el sitio
                spinner.css           // Estilos para spinner (Elemento que indica la carga del sitio)
 ```
+
+## Cómo funciona cada archivo
+
+#### Carpeta ``` 'public/' ```
+Los archivos ``` 'public/index.html' ``` y ``` 'public/index.html' ``` son páginas estaticas, las cuales serán actualizadas
+con información los archivos en la carpeta ``` 'scripts/' ```
 
 
 
