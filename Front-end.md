@@ -46,7 +46,7 @@ Genera una solicitud asincrona a la API, retorna una promesa con los datos, en e
 ###### ``` calculatePagination(data) ```
 
 Calcula la cantidad de paginas se generarán con la cantidad de objetos que hayab en ``` data ```. Además  llama a ``` injectPagination() ``` y 
-a ``` injectPage() ````
+a ``` injectPage() ```
 
 ###### ``` injectPagination() ```
 
