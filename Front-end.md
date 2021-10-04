@@ -81,11 +81,15 @@ Se encarga de generar el numero de items en el carrito de compras, también de g
 
 #### ``` cartList.js ```
 
+Este archivo se encarga de los scripts de la página ``` cartList.html ```
 
+###### ``` injectCartList() ```
 
+Se encarga de renderizar una lista con todos los elementos agregados al carrito de compras previamente.
 
+###### ``` resetCart() ```
 
-
+Se encarga de vaciar el carrito de compras.
 
 
 
