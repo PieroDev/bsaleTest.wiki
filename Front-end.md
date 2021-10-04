@@ -52,7 +52,7 @@ a ``` injectPage() ```
 
 Es la funcion que se encarga de 'renderizar' los elementos de paginación
 
-###### ``` injectPage(data) ````
+###### ``` injectPage(data) ```
 
 Es la función principal del proyecto, recibe los datos entregados por la API y los procesa para ser renderizados y mostrados en pantalla.
 
