@@ -74,7 +74,7 @@ Gracias a express y Router() podemos generar las rutas para administrar las ruta
 
 En este archivo hay distintas rutas, las cuales hacen distintas peticiones a la base de datos y retorna la información en caso de que sea exitoso.
 
-#### Ejemplo de ruta:
+#### Ejemplo de ruta
 
 En este caso, se maneja la ruta ``` /category/all ``` y se genera una petición a la DB. La cual en este caso retornará todas las categorias existentes en ella.
 
